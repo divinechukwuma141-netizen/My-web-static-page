@@ -1,2 +1,2 @@
-# My-web-static-page
+# Divine-web-static-page
 Web page directing to my email
